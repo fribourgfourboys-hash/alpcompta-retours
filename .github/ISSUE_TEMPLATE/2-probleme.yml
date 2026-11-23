@@ -1,0 +1,48 @@
+name: "🐞 Problème"
+description: Signaler quelque chose qui ne marche pas comme prévu
+title: "[Problème] "
+labels: ["problème"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tout ce qui est écrit ici est **public** : n'y mettez aucune donnée personnelle (noms, salaires, AVS, IBAN, factures)
+        ni capture d'écran avec de vraies données. Une **faille de sécurité** ? Écrivez plutôt à contact@alpcompta.ch.
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Ce qui ne marche pas
+      placeholder: "Ex. le PDF de la fiche de salaire ne s'ouvre pas"
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Comment le reproduire
+      description: Ce que vous avez fait, étape par étape.
+      placeholder: |
+        1. Ouvrir Salaires
+        2. Cliquer sur…
+        3. …
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce que vous attendiez
+  - type: input
+    id: version
+    attributes:
+      label: Version d'Alpcompta
+      description: Elle est écrite en bas de chaque page du programme.
+      placeholder: "Ex. 1.2.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: appareil
+    attributes:
+      label: Sur quel appareil
+      options:
+        - PC Windows
+        - Mac
+        - Linux / serveur
+        - Tablette
+        - Téléphone

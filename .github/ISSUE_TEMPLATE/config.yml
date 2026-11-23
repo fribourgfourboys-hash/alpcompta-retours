@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🔒 Faille de sécurité
+    url: mailto:contact@alpcompta.ch
+    about: Ne la publiez pas ici, écrivez à contact@alpcompta.ch.
+  - name: 🌐 Télécharger Alpcompta
+    url: https://alpcompta.ch
+    about: Présentation, téléchargement et conditions d'utilisation.

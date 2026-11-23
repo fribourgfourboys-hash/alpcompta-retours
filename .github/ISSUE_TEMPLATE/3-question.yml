@@ -1,0 +1,22 @@
+name: "❓ Question"
+description: Demander comment faire quelque chose dans Alpcompta
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tout ce qui est écrit ici est **public** : n'y mettez aucune donnée personnelle.
+        Les réponses sont données bénévolement et ne sont pas un conseil comptable, fiscal ou juridique.
+  - type: textarea
+    id: question
+    attributes:
+      label: Votre question
+      placeholder: "Ex. comment enregistrer un remboursement de frais à un employé ?"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version d'Alpcompta (facultatif)
+      placeholder: "Ex. 1.2.1"

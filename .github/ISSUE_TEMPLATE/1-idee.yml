@@ -1,0 +1,33 @@
+name: "💡 Idée"
+description: Proposer une amélioration ou une nouvelle fonction pour Alpcompta
+title: "[Idée] "
+labels: ["idée"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Tout ce qui est écrit ici est **public** : n'y mettez aucune donnée personnelle (noms, salaires, AVS, IBAN, factures).
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+      description: Ce que vous aimeriez pouvoir faire dans Alpcompta.
+      placeholder: "Ex. pouvoir imprimer la liste des factures à payer"
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Pourquoi ce serait utile
+      description: Dans quelle situation, pour quel métier.
+  - type: input
+    id: page
+    attributes:
+      label: Page du programme concernée (facultatif)
+      placeholder: "Ex. Salaires, Journal, TVA & bilan"
+  - type: input
+    id: version
+    attributes:
+      label: Version d'Alpcompta
+      description: Elle est écrite en bas de chaque page du programme.
+      placeholder: "Ex. 1.2.1"
