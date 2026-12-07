@@ -1,0 +1,12 @@
+{
+  "titre": "Plat du midi",
+  "dates": "du 7 au 11 décembre 2026",
+  "jours": [
+    {"jour": "Mardi", "date": "08.12", "ferme": "Férié – uniquement à la carte"},
+    {"jour": "Mercredi", "date": "09.12", "plat": "Gigot d’agneau confit aux olives et zeste d’agrumes", "accompagnement": "Couscous et légumes de saison", "prix": "22.–"},
+    {"jour": "Jeudi", "date": "10.12", "plat": "Jambon à l’os, sauce à l’oignon", "accompagnement": "Croquettes de pommes de terre et légumes de saison", "prix": "22.–"},
+    {"jour": "Vendredi", "date": "11.12", "plat": "Filets de perche à la façon du chef", "accompagnement": "Eblisotto et légumes de saison", "prix": "22.–"}
+  ],
+  "hit": {"texte": "Entrecôte de Black Angus, sauce délices des bois, pommes grenailles rôties en persillade, légumes de saison", "prix": "28.–"},
+  "dessert": {"texte": "Café, verrine gourmande de saison et glace au parfum au choix", "prix": "9.–"}
+}
