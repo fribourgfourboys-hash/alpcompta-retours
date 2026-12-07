@@ -24,3 +24,6 @@ h1{text-align:center;font-size:92px;font-weight:700;margin:26px 0 4px;letter-spa
 .box p{margin:0;font-size:26px;line-height:1.3}
 .box .price{display:block;margin-top:10px}
 .foot{text-align:center;font:19px Arial,sans-serif;color:var(--muted);margin-top:22px;letter-spacing:.04em}
+.logo{text-align:center}.logo img{height:262px;mix-blend-mode:multiply}
+.card{padding-top:55px}h1{font-size:78px;margin:6px 0 2px}.dates{font-size:30px}.orn{margin:16px 0 4px}.day{padding:15px 0}.dish{font-size:34px}
+.specials{margin-top:auto;padding-top:26px}
